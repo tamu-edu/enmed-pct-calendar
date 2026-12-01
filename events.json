@@ -7610,15 +7610,16 @@
     "mCal": "M1",
     "date": "11/30/2026",
     "start": "13:00",
-    "end": "16:00",
+    "end": "17:00",
     "category": "LC Small Groups",
-    "block": "PoM 1",
-    "weekNum": 19,
-    "week": "Week 19",
+    "block": "POM I",
+    "weekNum": 32,
+    "week": "Week 32",
     "desc": "LC Groups: Service Learning Presentation Lifestyle Medicine: Nutrition",
     "presenter": "LC Leaders",
     "info": "Additional info, please see Canvas",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "_id": "1051226_73",
