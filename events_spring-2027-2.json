@@ -6939,7 +6939,7 @@
     "_id": "025a53eb-5403-4d47-8afb-1e9c7f2e24ce"
   },
   {
-    "title": "Optional OSCE Retake Open Labe",
+    "title": "Optional OSCE Retake Open Lab",
     "date": "02/26/2027",
     "endDate": "",
     "start": "08:00",
@@ -6949,7 +6949,7 @@
     "block": "POM II",
     "weekNum": 44,
     "week": "Week 44",
-    "desc": "Optional OSCE Retake Open Labe",
+    "desc": "Optional OSCE Retake Open Lab",
     "calYear": "2030",
     "mCal": "M1",
     "mand": "No",
