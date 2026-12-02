@@ -7336,5 +7336,26 @@
     "info": "",
     "presenter": "Dr. Mobaraki & Dr. Parikh",
     "_id": "24a1e258-2fbc-4aaf-b3d4-0a2dc9edcafc"
+  },
+  {
+    "title": "Optional Open Lab to Practice OSCE 1",
+    "date": "01/05/2027",
+    "endDate": "01/05/2027",
+    "start": "",
+    "end": "",
+    "allDay": true,
+    "category": "Session",
+    "block": "POM II",
+    "weekNum": 37,
+    "week": "Week 37",
+    "desc": "Optional Open Lab to Practice OSCE 1",
+    "calYear": "2030",
+    "mCal": "M1",
+    "mand": "No",
+    "group": "All Students",
+    "location": "",
+    "info": "",
+    "presenter": "Dr. Parikh",
+    "_id": "b636f245-0f12-4596-a57c-d6e3982de139"
   }
 ]
