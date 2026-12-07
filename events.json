@@ -1546,15 +1546,15 @@
     "endDate": ""
   },
   {
-    "title": "[OPT] Exam Review",
+    "title": "Exam Review",
     "date": "12/03/2026",
     "start": "13:00",
     "end": "14:00",
     "category": "ITDE",
     "block": "ITDE 611",
-    "weekNum": 28,
-    "week": "Week 28",
-    "desc": "[OPT] Exam Review",
+    "weekNum": 32,
+    "week": "Week 32",
+    "desc": "Exam Review",
     "calYear": "2030",
     "mCal": "M1",
     "mand": "No",
@@ -1563,7 +1563,8 @@
     "_id": "13_05142026_21",
     "info": "Exam Review",
     "presenter": "",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "Final Exam",
