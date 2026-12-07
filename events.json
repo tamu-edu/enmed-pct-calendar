@@ -7631,16 +7631,17 @@
     "calYear": "2030",
     "mCal": "M1",
     "date": "12/07/2026",
-    "start": "08:00",
+    "start": "09:00",
     "end": "12:00",
     "category": "Session",
-    "block": "PoM 1",
-    "weekNum": 20,
-    "week": "Week 20",
+    "block": "POM I",
+    "weekNum": 33,
+    "week": "Week 33",
     "desc": "IPE Event",
     "presenter": "Dr. Lee",
     "info": "Additional info, please see Canvas",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "_id": "1051226_74",
