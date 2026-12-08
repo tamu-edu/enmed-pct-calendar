@@ -4647,7 +4647,7 @@
     "_id": "fe91a5e4-3470-4ce9-a901-226f3e96e590"
   },
   {
-    "title": "TTC Blackout Session",
+    "title": "TTC Session",
     "date": "04/02/2027",
     "endDate": "",
     "start": "09:00",
@@ -4657,7 +4657,7 @@
     "block": "TTC",
     "weekNum": 49,
     "week": "Week 49",
-    "desc": "TTC Blackout Session",
+    "desc": "TTC Session",
     "calYear": "2029",
     "mCal": "M2",
     "mand": "Yes",
