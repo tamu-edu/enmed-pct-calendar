@@ -1938,8 +1938,8 @@
     "end": "11:30",
     "category": "Session",
     "block": "FOM II",
-    "weekNum": 5,
-    "week": "Week 5",
+    "weekNum": 34,
+    "week": "Week 34",
     "desc": "Active Learning Session",
     "calYear": "2030",
     "mCal": "M1",
@@ -1947,9 +1947,10 @@
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "3051226_17",
-    "info": "2.13 Cholinergics I (Direct cholinergics), \n2.14 Cholinergics II (Indirect), \n2.15 - Anticholinergics ",
+    "info": "2.14 - Cholinergics I (Direct Cholinergics)\n2.15 - Cholinergics II (Indirect)\n2.16 - Anticholinergics",
     "presenter": "Dr. Rogers",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "TBL",
