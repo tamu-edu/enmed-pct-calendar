@@ -680,7 +680,7 @@
     "title": "ITDE 613 Midterm 3",
     "date": "12/14/2026",
     "start": "13:30",
-    "end": "15:30",
+    "end": "14:30",
     "category": "EXAM",
     "block": "ITDE 613",
     "weekNum": 34,
@@ -693,7 +693,7 @@
     "location": "4th Flr Exam Rm 409 EnMed Twr",
     "_id": "05212026_311",
     "info": "",
-    "presenter": "",
+    "presenter": "Dr. Agrawal",
     "endDate": "",
     "allDay": false,
     "examPairId": "aec63880-8bd6-4bf3-9f44-eccbeb1e6a04"
