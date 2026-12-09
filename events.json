@@ -1834,8 +1834,8 @@
     "end": "12:00",
     "category": "Session",
     "block": "FOM II",
-    "weekNum": 4,
-    "week": "Week 4",
+    "weekNum": 33,
+    "week": "Week 33",
     "desc": "Active Learning Session",
     "calYear": "2030",
     "mCal": "M1",
@@ -1843,9 +1843,10 @@
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "3051226_12",
-    "info": "",
+    "info": "2.05 Prenatal and Adult Screening and Pharmacogenomics\n2.06 DNA Diagnostics",
     "presenter": "Dr. Ramos",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "Introduction to Precision Medicine",
@@ -1874,8 +1875,8 @@
     "end": "12:00",
     "category": "Session",
     "block": "FOM II",
-    "weekNum": 4,
-    "week": "Week 4",
+    "weekNum": 33,
+    "week": "Week 33",
     "desc": "Active Learning Session",
     "calYear": "2030",
     "mCal": "M1",
@@ -1883,9 +1884,10 @@
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "3051226_14",
-    "info": "2.07 - Basic Pharmacokinetics, \n2.08 - Clinical Pharmacokinetics, \n2.09 - Drug Receptors and Drug Response, \n2.10 - Drug Metabolism ",
+    "info": "2.07- X/Y Linked Inheritance, Epigenetics,\nand Genomic Imprinting\n2.08 - Basic Pharmacokinetics\n2.09 - Clinical Pharmacokinetics\n2.10 - Drug Receptors and Drug Response\n2.11 - Drug Metabolism",
     "presenter": "Dr. Rogers",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "Active Learning Session",
@@ -1894,8 +1896,8 @@
     "end": "12:00",
     "category": "Session",
     "block": "FOM II",
-    "weekNum": 4,
-    "week": "Week 4",
+    "weekNum": 33,
+    "week": "Week 33",
     "desc": "Active Learning Session",
     "calYear": "2030",
     "mCal": "M1",
@@ -1903,9 +1905,10 @@
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "3051226_15",
-    "info": "2.11 Biologics and Biosimilars, \n2.12 Glucocorticoids ",
+    "info": "2.11 Biologics and Biosimilars, \n2.12 Glucocorticoids",
     "presenter": "Dr. Rogers",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "TBL",
@@ -1914,8 +1917,8 @@
     "end": "15:00",
     "category": "TBL",
     "block": "FOM II",
-    "weekNum": 4,
-    "week": "Week 4",
+    "weekNum": 33,
+    "week": "Week 33",
     "desc": "TBL",
     "calYear": "2030",
     "mCal": "M1",
@@ -1923,9 +1926,10 @@
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "3051226_16",
-    "info": "",
+    "info": "TBL Pre-Reading 1 & 2 (see Canvas)",
     "presenter": "Dr. Eadeh",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "Active Learning Session",
@@ -1954,8 +1958,8 @@
     "end": "15:00",
     "category": "TBL",
     "block": "FOM II",
-    "weekNum": 5,
-    "week": "Week 5",
+    "weekNum": 34,
+    "week": "Week 34",
     "desc": "TBL",
     "calYear": "2030",
     "mCal": "M1",
@@ -1963,9 +1967,10 @@
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "3051226_18",
-    "info": "",
+    "info": "Weakness and Ptosis; TBL Pre-reading (see Canvas; releases 12/10)",
     "presenter": "TBD",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "Active Learning Session",
@@ -1974,8 +1979,8 @@
     "end": "10:30",
     "category": "Session",
     "block": "FOM II",
-    "weekNum": 5,
-    "week": "Week 5",
+    "weekNum": 34,
+    "week": "Week 34",
     "desc": "Active Learning Session",
     "calYear": "2030",
     "mCal": "M1",
@@ -1985,7 +1990,8 @@
     "_id": "3051226_19",
     "info": "2.16 - Adrenergics I (direct sympathomimetics) & II,\n2.17 - Adrenergics II (indirect sympathomimetcs),\n2.18 Antiadrenergics I (alpha blockers),\n2.19 Antiadrenergics II (beta blockers)",
     "presenter": "Dr. Rogers",
-    "endDate": ""
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "Faculty Review",
@@ -1994,8 +2000,8 @@
     "end": "12:00",
     "category": "Session",
     "block": "FOM II",
-    "weekNum": 5,
-    "week": "Week 5",
+    "weekNum": 34,
+    "week": "Week 34",
     "desc": "Faculty Review",
     "calYear": "2030",
     "mCal": "M1",
@@ -2004,8 +2010,9 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "3051226_20",
     "info": "Unit 2 Handouts",
-    "presenter": "Dr. Rogers,\nDr. Ramos",
-    "endDate": ""
+    "presenter": "Dr. Rogers,Dr. Ramos",
+    "endDate": "",
+    "allDay": false
   },
   {
     "title": "Exam 2 and NBME Check-In",
