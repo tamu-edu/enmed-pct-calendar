@@ -3583,7 +3583,7 @@
     "end": "17:00",
     "allDay": false,
     "category": "Session",
-    "block": "",
+    "block": "MSGR",
     "weekNum": 52,
     "week": "Week 52",
     "desc": "MSGR Oral Presentation, Grand Rounds Day",
