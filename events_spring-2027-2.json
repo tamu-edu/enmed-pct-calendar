@@ -3541,7 +3541,7 @@
     "end": "12:00",
     "allDay": false,
     "category": "Session",
-    "block": "",
+    "block": "MSGR",
     "weekNum": 39,
     "week": "Week 39",
     "desc": "MSGR Orientation",
