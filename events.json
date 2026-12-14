@@ -14260,5 +14260,26 @@
     "_id": "a0b22339-8ca3-4802-a8c6-a63e6eb511a1",
     "info": "Lunch provided",
     "presenter": "Academic Success Presentation/ Student Success Panel"
+  },
+  {
+    "title": "IDE 613 Final Remarks",
+    "date": "12/14/2026",
+    "endDate": "",
+    "start": "14:30",
+    "end": "15:30",
+    "allDay": false,
+    "category": "Session",
+    "block": "",
+    "weekNum": 34,
+    "week": "Week 34",
+    "desc": "IDE 613 Final Remarks",
+    "calYear": "2029",
+    "mCal": "M1",
+    "mand": "Yes",
+    "group": "All Students",
+    "location": "216",
+    "info": "",
+    "presenter": "Dr. Agrawal",
+    "_id": "1f30aa5f-f21d-495a-bd2f-c7090a4ea7d9"
   }
 ]
