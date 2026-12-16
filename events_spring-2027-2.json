@@ -4668,7 +4668,7 @@
     "_id": "c70ccd7e-b952-4e79-8792-5c96dc03045c"
   },
   {
-    "title": "TTC Psychiatry Blackout Session",
+    "title": "TTC Transition to Clerkship Blackout Session",
     "date": "03/29/2027",
     "endDate": "",
     "start": "13:00",
@@ -4678,13 +4678,13 @@
     "block": "TTC",
     "weekNum": 49,
     "week": "Week 49",
-    "desc": "TTC Psychiatry Blackout Session",
+    "desc": "TTC Transition to Clerkship Blackout Session",
     "calYear": "2029",
     "mCal": "M2",
     "mand": "Yes",
     "group": "All Students",
     "location": "2nd Floor Room 216 A/B EnMed Tower",
-    "info": "",
+    "info": "1PM - 5PM Psychiatry Session \nPlease refer to Canvas for the individual student schedules and location details.",
     "presenter": "Dr. Godreau",
     "_id": "271e559f-9698-4e98-9c5b-06319ba9c220"
   },
