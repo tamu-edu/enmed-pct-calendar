@@ -2633,7 +2633,7 @@
     "block": "Neuro",
     "weekNum": 51,
     "week": "Week 51",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -2641,7 +2641,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "9aa6a003-7677-4b7a-84c5-3380973324a2",
     "info": "3.18 Anatomy - Vestibular System and Pathways 3.19 Anatomy - Auditory Pathway",
-    "presenter": "Day"
+    "presenter": "Dr. Omole"
   },
   {
     "title": "Active Learning",
@@ -2738,15 +2738,15 @@
     "block": "Neuro",
     "weekNum": 50,
     "week": "Week 50",
-    "desc": "",
+    "desc": "Clinical Correlation",
     "calYear": "",
     "mCal": "M1",
-    "mand": "No",
+    "mand": "Yes",
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "71dc6a0c-bdd8-4d93-aec4-d47bfde063e5",
-    "info": "No handout",
-    "presenter": ""
+    "info": "Stroke/Aphasia",
+    "presenter": "Dr. Papageorgiou"
   },
   {
     "title": "Active Learning",
@@ -2812,17 +2812,17 @@
     "presenter": ""
   },
   {
-    "title": "[TENTATIVELY SCHEDULED] ENG/MED Workshop",
+    "title": "ENG/MED Workshop",
     "date": "04/08/2027",
     "endDate": "",
-    "start": "13:00",
-    "end": "15:00",
+    "start": "14:00",
+    "end": "16:00",
     "allDay": false,
     "category": "Workshop",
     "block": "Neuro",
     "weekNum": 50,
     "week": "Week 50",
-    "desc": "[TENTATIVELY SCHEDULED] ENG/MED Workshop",
+    "desc": "ENG/MED Workshop",
     "calYear": "",
     "mCal": "M1",
     "mand": "Yes",
@@ -2830,20 +2830,20 @@
     "location": "MITIE",
     "_id": "a615fe7d-1e40-401d-861c-407d8d492e80",
     "info": "",
-    "presenter": ""
+    "presenter": "Dr. Billnitzer"
   },
   {
     "title": "Neuro Anatomy Lab / Active Learning",
     "date": "04/06/2027",
     "endDate": "",
     "start": "09:00",
-    "end": "11:30",
+    "end": "12:00",
     "allDay": false,
     "category": "Session",
     "block": "Neuro",
     "weekNum": 50,
     "week": "Week 50",
-    "desc": "",
+    "desc": "Neuro Anatomy Lab / Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -2935,8 +2935,8 @@
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "077e8ea9-e177-4e17-806d-4b947c1257dd",
-    "info": "Stroke (no handouts)",
-    "presenter": ""
+    "info": "Pain (no handouts)",
+    "presenter": "Dr. Green"
   },
   {
     "title": "Neuro Wet Lab Review",
@@ -3033,7 +3033,7 @@
     "block": "Neuro",
     "weekNum": 49,
     "week": "Week 49",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -3041,7 +3041,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "7929f8e8-bd8c-4111-8529-c4ba6756be13",
     "info": "2.21 Anatomy - Spinal Cord Reflexes 2.22 Pharmacology - Migraine Therapy",
-    "presenter": "Day and Rogers"
+    "presenter": "Dr. Rogers"
   },
   {
     "title": "Active Learning",
@@ -3128,45 +3128,24 @@
     "presenter": "Billnitzer"
   },
   {
-    "title": "EnMed Correlation",
-    "date": "03/23/2027",
-    "endDate": "",
-    "start": "13:00",
-    "end": "14:00",
-    "allDay": false,
-    "category": "Session",
-    "block": "Neuro",
-    "weekNum": 48,
-    "week": "Week 48",
-    "desc": "",
-    "calYear": "",
-    "mCal": "M1",
-    "mand": "Yes",
-    "group": "All Students",
-    "location": "2nd Flr Rm 212 A/B EnMed Twr",
-    "_id": "99e90a7a-f9b8-4d65-903b-ead2c8778e75",
-    "info": "Neurosurgery (no handout)",
-    "presenter": ""
-  },
-  {
     "title": "Neuro Lab - Anatomy",
     "date": "03/23/2027",
     "endDate": "",
-    "start": "09:30",
+    "start": "09:00",
     "end": "12:00",
     "allDay": false,
     "category": "Session",
     "block": "Neuro",
     "weekNum": 48,
     "week": "Week 48",
-    "desc": "",
+    "desc": "Neuro Lab - Anatomy",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "23994718-dbbf-48cc-a611-3e216bc61057",
-    "info": "2.7 Anatomy - Sensory pathways 2.8 Anatomy - Motor Pathways 2.9 Anatomy - Cranial nerves",
+    "info": "2.7 Anatomy - Sensory pathways 2.8 Anatomy - Motor Pathways 2.9 Anatomy - Cranial nerves; spinal cord reflexes",
     "presenter": "Day"
   },
   {
@@ -3201,7 +3180,7 @@
     "block": "Neuro",
     "weekNum": 47,
     "week": "Week 47",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -3209,7 +3188,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "9e94f1c9-4f9f-41bc-8bb7-904d5d8bf5c0",
     "info": "2.2 Anatomy - Blood Supply, BBB & Dural Venous Sinuses 2.3 Anatomy – Ventricles, CSF, Meninges 2.4 Anatomy - Neurodevelopment",
-    "presenter": "Day and Omole"
+    "presenter": "Dr. Omole"
   },
   {
     "title": "Basic Neurological Exam",
@@ -3307,7 +3286,7 @@
     "block": "Neuro",
     "weekNum": 38,
     "week": "Week 38",
-    "desc": "",
+    "desc": "TBL",
     "calYear": "",
     "mCal": "M1",
     "mand": "Yes",
@@ -3315,7 +3294,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "1b1e29a6-1810-408f-909c-385c7f9ff669",
     "info": "Psychiatric Cases",
-    "presenter": ""
+    "presenter": "Drs. Paolini and Yeh"
   },
   {
     "title": "Active Learning",
@@ -3328,7 +3307,7 @@
     "block": "Neuro",
     "weekNum": 38,
     "week": "Week 38",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -3336,7 +3315,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "500b79a9-5ea4-4a7c-96be-fb52bb2d46da",
     "info": "1.15 Pediatrics -Milestones and Developmental/Behavioral Disorders",
-    "presenter": ""
+    "presenter": "Dr. Gibson"
   },
   {
     "title": "Active Learning",
@@ -3349,7 +3328,7 @@
     "block": "Neuro",
     "weekNum": 38,
     "week": "Week 38",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -3357,7 +3336,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "d9036102-6ada-49ee-871d-4547119cd09f",
     "info": "1.12 Pharmacology - Anxiolytics, Hypnotics & Muscle Relaxants 1.13 Pharmacology - Antidepressant Drugs 1.14 Pharmacology - Stimulants for AD/HD",
-    "presenter": "Rogers"
+    "presenter": "Dr. Rogers"
   },
   {
     "title": "Active Learning",
@@ -3370,7 +3349,7 @@
     "block": "Neuro",
     "weekNum": 38,
     "week": "Week 38",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -3378,7 +3357,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "e4a66453-9907-4b1a-b33f-509f912b825b",
     "info": "1.8 Psychiatry - Alcohol Abuse 1.9 Psychiatry - Personality Disorders 1.10 Psychiatry - Somatic Symptom and Related Disorders 1.11 Psychiatry - Eating Disorders",
-    "presenter": ""
+    "presenter": "Dr. Yeh"
   },
   {
     "title": "Active Learning",
@@ -3391,7 +3370,7 @@
     "block": "Neuro",
     "weekNum": 37,
     "week": "Week 37",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -3399,7 +3378,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "80c98997-4d98-4dfe-9d0f-2d7d0ffe89d3",
     "info": "1.5 Pharmacology - Neurotransmission, Receptors & Drug Actions 1.6 Pharmacology - Concepts of CNS Pharmacology & Drug Dependence 1.7 Pharmacology - Antipsychotic Drugs",
-    "presenter": "Rogers"
+    "presenter": "Dr. Rogers"
   },
   {
     "title": "Active Learning",
@@ -3412,7 +3391,7 @@
     "block": "Neuro",
     "weekNum": 37,
     "week": "Week 37",
-    "desc": "",
+    "desc": "Active Learning",
     "calYear": "",
     "mCal": "M1",
     "mand": "No",
@@ -3420,7 +3399,7 @@
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "1078cd26-82a9-4591-a804-06985b5b6eaa",
     "info": "1.1 Psychiatry - Overview and Ego Defenses 1.2 Psychiatry - Anxiety Disorders 1.3 Psychiatry - Mood Disorders 1.4 Psychiatry - Psychotic Disorders",
-    "presenter": ""
+    "presenter": "Dr. Yeh"
   },
   {
     "title": "Clinical Correlation",
@@ -3433,15 +3412,15 @@
     "block": "Neuro",
     "weekNum": 37,
     "week": "Week 37",
-    "desc": "",
+    "desc": "Clinical Correlation",
     "calYear": "",
     "mCal": "M1",
     "mand": "Yes",
     "group": "All Students",
     "location": "2nd Flr Rm 212 A/B EnMed Twr",
     "_id": "780b41b8-d698-4092-b297-f3f9a615e0af",
-    "info": "Basic Psychiatric Exam Videos (pre - watch)",
-    "presenter": "Flack"
+    "info": "Basic Psychiatric Exam",
+    "presenter": "Dr. Safavi"
   },
   {
     "title": "Orientation",
